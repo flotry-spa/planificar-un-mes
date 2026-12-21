@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite esta herramienta por su nombre y su version."
+title: "Planificar un mes"
+type: software
+authors:
+  - name: "FLOTRY SpA"
+version: 1.0.0

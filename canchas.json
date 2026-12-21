@@ -1,0 +1,22 @@
+{
+  "mode": "bloque",
+  "spaces": 2,
+  "daysPerWeek": 3,
+  "hoursPerDay": 8,
+  "peakHoursPerDay": 2,
+  "blockMinutes": 60,
+  "variablePerHour": 0,
+  "peakPrice": 1000,
+  "offPrice": 500,
+  "noShowPct": 25,
+  "fixedMonthly": 0,
+  "vat": "no",
+  "scenarios": [
+    {
+      "peakPct": 100,
+      "offPct": 50
+    }
+  ],
+  "manualMinutes": 6,
+  "assistedMinutes": 3
+}

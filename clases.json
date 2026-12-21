@@ -1,0 +1,10 @@
+{
+  "group": true,
+  "lessonsPerStudent": 4,
+  "students": 6,
+  "capacity": 8,
+  "pricePerLesson": 10000,
+  "fixedCosts": 20000,
+  "costPerSession": 5000,
+  "incomeGoal": 160000
+}
