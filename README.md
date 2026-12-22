@@ -1,5 +1,7 @@
 # Planificar un mes · 1.0.0
 
+**Usar en el navegador, sin descargar:** [¿Cuánto cobrar por mis clases?](https://flotry-spa.github.io/planificar-un-mes/clases.html) · [¿Cuántos bloques puedo reservar al mes?](https://flotry-spa.github.io/planificar-un-mes/canchas.html). Cada página trae el código para incrustarla en otro sitio. Los cálculos se hacen en el navegador y no se envían datos.
+
 Descomprime el conjunto y abre index.html en un navegador con JavaScript. Mantén motor.js junto al HTML. No hay cuenta, dependencias de red, telemetría ni almacenamiento de datos por la herramienta. No introduzcas información personal. Cambiar de modelo borra los campos.
 
 ## Dos ejercicios para reproducir
